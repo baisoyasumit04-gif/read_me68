@@ -10,9 +10,9 @@ Data Analyst |Business Analyst|Data Scientist
 
 <p align="center">
 <a href="mailto:baisoyasumit04@gmail.com">
-<a link="www.linkedin.com/in/sumitbaisoyaa"
 <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+</a> 
+<a link="www.linkedin.com/in/sumitbaisoyaa
 
 <a href="www.linkedin.com/in/sumitbaisoyaa">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
